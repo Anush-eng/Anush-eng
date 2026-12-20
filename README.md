@@ -1,4 +1,3 @@
-
 # Hi, I am Anush B
 
 <h3 align="center">
@@ -25,19 +24,11 @@
 
 ## Projects
 
-### THRIVE – AI-Driven Predictive and Adaptive Smart Home Ecosystem
+### CareerVerse – Career Development and Internship Readiness Platform
 
-An intelligent smart home ecosystem designed to support predictive automation and adaptive home management through integrated smart modules.
+An Android-based career development platform designed to support personalized learning roadmaps and role-based access.
 
-### AquaTrace – AI-Driven Coastal Pollution Fingerprinting and Source Identification System
-
-An intelligent coastal water monitoring system focused on pollution fingerprinting, environmental data analysis and potential pollution source identification.
-
-### InciHeal – Autonomous AI-Based Incident Detection and Self-Healing System
-
-An intelligent system designed to monitor web applications, detect runtime failures, analyze potential root causes and execute predefined corrective actions.
-
-**Tech:** Python, FastAPI, React.js, LangChain.
+**Tech:** Java, Android Studio, Gson, SharedPreferences.
 
 ### AgriSure – AI-Driven Contract Farming System for Stable Market Access
 
@@ -45,11 +36,19 @@ An AI-powered agricultural platform focused on crop price prediction and digital
 
 **Tech:** Python, React.js, Node.js, MongoDB, Scikit-learn.
 
-### CareerVerse – Career Development and Internship Readiness Platform
+### InciHeal – Autonomous AI-Based Incident Detection and Self-Healing System
 
-An Android-based career development platform designed to support personalized learning roadmaps and role-based access.
+An intelligent system designed to monitor web applications, detect runtime failures, analyze potential root causes and execute predefined corrective actions.
 
-**Tech:** Java, Android Studio, Gson, SharedPreferences.
+**Tech:** Python, FastAPI, React.js, LangChain.
+
+### AquaTrace – AI-Driven Coastal Pollution Fingerprinting and Source Identification System
+
+An intelligent coastal water monitoring system focused on pollution fingerprinting, environmental data analysis and potential pollution source identification.
+
+### THRIVE – AI-Driven Predictive and Adaptive Smart Home Ecosystem
+
+An intelligent smart home ecosystem designed to support predictive automation and adaptive home management through integrated smart modules.
 
 ---
 
