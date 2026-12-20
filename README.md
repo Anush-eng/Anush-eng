@@ -27,13 +27,9 @@
 
 ### THRIVE – AI-Driven Predictive and Adaptive Smart Home Ecosystem
 
-[View Repository](https://github.com/Anush-eng/THRIVE-AI-Driven-Predictive-and-Adaptive-Smart-Home-Ecosystem)
-
 An intelligent smart home ecosystem designed to support predictive automation and adaptive home management through integrated smart modules.
 
 ### AquaTrace – AI-Driven Coastal Pollution Fingerprinting and Source Identification System
-
-[View Repository](https://github.com/Anush-eng/AquaTrace-AI-Driven-Coastal-Pollution-Fingerprinting-and-Source-Identification-System)
 
 An intelligent coastal water monitoring system focused on pollution fingerprinting, environmental data analysis and potential pollution source identification.
 
@@ -44,8 +40,6 @@ An intelligent system designed to monitor web applications, detect runtime failu
 **Tech:** Python, FastAPI, React.js, LangChain.
 
 ### AgriSure – AI-Driven Contract Farming System for Stable Market Access
-
-[View Repository](https://github.com/Anush-eng/AgriSure-AI-Driven-Contract-Farming)
 
 An AI-powered agricultural platform focused on crop price prediction and digital contract farming to support stable market access.
 
