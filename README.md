@@ -1,5 +1,5 @@
 
-# Hi , I am Anush B
+# Hi 👋, I'm Anush B
 
 <h3 align="center">
   Pre-Final Year CSE Student @ Chennai Institute of Technology
@@ -7,10 +7,6 @@
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;Agentic+AI+%26+Cloud+Enthusiast;Building+Intelligent+Systems;Exploring+AI-Powered+Applications;Passionate+Problem+Solver" alt="Typing SVG"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00D9FF&style=flat-square"/>
 </p>
 
 ---
@@ -29,10 +25,10 @@
 
 ## 🔭 Currently Working On
 
-- 🤖 InciHeal – Autonomous AI-Based Incident Detection and Self-Healing System.
-- 🌾 AgriSure – AI Crop Price Prediction and Digital Contract Farming Platform.
-- 🛰️ UrbanMapper AI – Satellite Imagery Analysis.
-- 📱 CareerVerse – Career Development and Internship Readiness Platform.
+- 🤖 **InciHeal** – Autonomous AI-Based Incident Detection and Self-Healing System.
+- 🌾 **AgriSure** – AI Crop Price Prediction and Digital Contract Farming Platform.
+- 🛰️ **UrbanMapper AI** – Satellite Imagery Analysis.
+- 📱 **CareerVerse** – Career Development and Internship Readiness Platform.
 
 ---
 
@@ -41,7 +37,7 @@
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css"/>
 </p>
 
 ### AI & Machine Learning
@@ -69,13 +65,13 @@
 ### Cloud & DevOps
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git"/>
+  <img src="https://skillicons.dev/icons?i=aws,docker"/>
 </p>
 
 ### Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,postman,github"/>
+  <img src="https://skillicons.dev/icons?i=vscode,github"/>
 </p>
 
 ---
@@ -83,21 +79,25 @@
 ## 🚀 Featured Projects
 
 ### 🤖 InciHeal
+
 Autonomous AI-Based Incident Detection and Self-Healing System for Web Applications.
 
 **Tech:** Python, FastAPI, React.js, LangChain.
 
 ### 🌾 AgriSure
+
 AI-powered Crop Price Prediction and Digital Contract Farming Platform.
 
 **Tech:** Python, React.js, Node.js, MongoDB, Scikit-learn.
 
 ### 🛰️ UrbanMapper AI
+
 Satellite imagery intelligence with automated change detection and image segmentation.
 
 **Tech:** Python, U-Net, EuroSAT, Sentinel-2, QGIS.
 
 ### 📱 CareerVerse
+
 Android-based Career Development and Internship Readiness Platform.
 
 **Tech:** Java, Android Studio, Gson, SharedPreferences.
@@ -110,15 +110,13 @@ Android-based Career Development and Internship Readiness Platform.
 - **L2M LABS** – Associate Trainee | College ERP Admission Module.
 - **Edunet Foundation (IBM SkillsBuild)** – AI & Cloud Technologies Virtual Intern.
 - **EduSkills Academy** – AI Deployment & Automation Internship.
-- **Pegasystems / SmartBridge** – National Internship Program.
-- **Accenture Forage** – Software Engineering Virtual Experience.
+- **ServiceNow University** – Virtual Internship Program (May 2026).
 
 ---
 
 ## 🌐 Programs & Communities
 
-- 🚀 NVIDIA 6G Developer Program – Accepted Member.
-- ☁️ Google Cloud Study Jams 2025–26 – Completed.
+- 🚀 NVIDIA 6G Developer Program.
 - 🤝 Internshala Student Partner.
 
 ---
@@ -130,23 +128,14 @@ Android-based Career Development and Internship Readiness Platform.
 
 ---
 
-## 📜 Certifications
+## 📜 Certifications & Training
 
-- AWS Cloud Practitioner.
+- AWS Cloud Practitioner (Training & Certification).
 - Agentic AI Certified Foundations Associate – Oracle University.
 - Microsoft Copilot Training – Microsoft Elevate.
 - Artificial Intelligence Fundamentals – IBM SkillsBuild.
-- MongoDB Basics.
 - Prompt Engineering – Infosys Springboard.
 - Agile Scrum in Practice – Infosys Springboard.
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" width="100%"/>
-</p>
 
 ---
 
@@ -154,10 +143,10 @@ Android-based Career Development and Internship Readiness Platform.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/anushb12345/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
