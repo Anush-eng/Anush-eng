@@ -1,5 +1,5 @@
 
-# Hi , I'm Anush B
+# Hi , I am Anush B
 
 <h3 align="center">
   Pre-Final Year CSE Student @ Chennai Institute of Technology
