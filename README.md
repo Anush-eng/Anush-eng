@@ -1,5 +1,5 @@
 
-# Hi , I am Anush B
+# Hi, I am Anush B
 
 <h3 align="center">
   Pre-Final Year CSE Student @ Chennai Institute of Technology
@@ -11,28 +11,28 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Pre-Final Year Computer Science Engineering Student at Chennai Institute of Technology.
-- 🤖 Exploring Agentic AI, Artificial Intelligence and Intelligent Systems.
-- ☁️ Interested in Cloud Computing and AI Deployment.
-- 💼 Internshala Student Partner.
-- 🏢 Former Associate Trainee at L2M LABS.
-- 💡 Building practical AI-powered applications and backend systems.
-- 🧩 Passionate about Data Structures, Algorithms and problem-solving.
-
----
-
-## 🔭 Currently Working On
-
-- 🤖 **InciHeal** – Autonomous AI-Based Incident Detection and Self-Healing System.
-- 🌾 **AgriSure** – AI Crop Price Prediction and Digital Contract Farming Platform.
-- 🛰️ **UrbanMapper AI** – Satellite Imagery Analysis.
-- 📱 **CareerVerse** – Career Development and Internship Readiness Platform.
+- Pre-Final Year Computer Science Engineering Student at Chennai Institute of Technology.
+- Exploring Agentic AI, Artificial Intelligence and Intelligent Systems.
+- Interested in Cloud Computing and AI Deployment.
+- Internshala Student Partner.
+- Former Associate Trainee at L2M LABS.
+- Building practical AI-powered applications and backend systems.
+- Passionate about Data Structures, Algorithms and problem-solving.
 
 ---
 
-## 🛠️ Tech Stack
+## Currently Working On
+
+- **InciHeal** – Autonomous AI-Based Incident Detection and Self-Healing System.
+- **AgriSure** – AI Crop Price Prediction and Digital Contract Farming Platform.
+- **UrbanMapper AI** – Satellite Imagery Analysis.
+- **CareerVerse** – Career Development and Internship Readiness Platform.
+
+---
+
+## Tech Stack
 
 ### Programming Languages
 
@@ -47,7 +47,7 @@
 </p>
 
 <p>
-  LangChain • NLP • Agentic AI • RAG • Prompt Engineering
+  LangChain | NLP | Agentic AI | RAG | Prompt Engineering
 </p>
 
 ### Frontend & Backend
@@ -76,27 +76,27 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🤖 InciHeal
+### InciHeal
 
 Autonomous AI-Based Incident Detection and Self-Healing System for Web Applications.
 
 **Tech:** Python, FastAPI, React.js, LangChain.
 
-### 🌾 AgriSure
+### AgriSure
 
 AI-powered Crop Price Prediction and Digital Contract Farming Platform.
 
 **Tech:** Python, React.js, Node.js, MongoDB, Scikit-learn.
 
-### 🛰️ UrbanMapper AI
+### UrbanMapper AI
 
 Satellite imagery intelligence with automated change detection and image segmentation.
 
 **Tech:** Python, U-Net, EuroSAT, Sentinel-2, QGIS.
 
-### 📱 CareerVerse
+### CareerVerse
 
 Android-based Career Development and Internship Readiness Platform.
 
@@ -104,7 +104,7 @@ Android-based Career Development and Internship Readiness Platform.
 
 ---
 
-## 💼 Experience & Leadership
+## Experience & Leadership
 
 - **Internshala Student Partner (ISP)** – Student engagement and campus outreach.
 - **L2M LABS** – Associate Trainee | College ERP Admission Module.
@@ -114,21 +114,21 @@ Android-based Career Development and Internship Readiness Platform.
 
 ---
 
-## 🌐 Programs & Communities
+## Programs & Communities
 
-- 🚀 NVIDIA 6G Developer Program.
-- 🤝 Internshala Student Partner.
-
----
-
-## 🏆 Achievements
-
-- 🏆 **AgentBlazer Champion 2026** – Salesforce Trailhead.
-- 🔥 **Top 13% Learner** – Duolingo (504-day streak).
+- NVIDIA 6G Developer Program.
+- Internshala Student Partner.
 
 ---
 
-## 📜 Certifications & Training
+## Achievements
+
+- **AgentBlazer Champion 2026** – Salesforce Trailhead.
+- **Top 13% Learner** – Duolingo (504-day streak).
+
+---
+
+## Certifications & Training
 
 - AWS Cloud Practitioner (Training & Certification).
 - Agentic AI Certified Foundations Associate – Oracle University.
@@ -139,7 +139,7 @@ Android-based Career Development and Internship Readiness Platform.
 
 ---
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/anushb12345/">
@@ -151,5 +151,5 @@ Android-based Career Development and Internship Readiness Platform.
 </p>
 
 <p align="center">
-  <b>✨ Learning, Building and Growing Every Day! ✨</b>
+  <b>Learning, Building and Growing Every Day!</b>
 </p>
