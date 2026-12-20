@@ -23,12 +23,39 @@
 
 ---
 
-## Currently Working On
+## Projects
 
-- **InciHeal** – Autonomous AI-Based Incident Detection and Self-Healing System.
-- **AgriSure** – AI Crop Price Prediction and Digital Contract Farming Platform.
-- **UrbanMapper AI** – Satellite Imagery Analysis.
-- **CareerVerse** – Career Development and Internship Readiness Platform.
+### THRIVE – AI-Driven Predictive and Adaptive Smart Home Ecosystem
+
+[View Repository](https://github.com/Anush-eng/THRIVE-AI-Driven-Predictive-and-Adaptive-Smart-Home-Ecosystem)
+
+An intelligent smart home ecosystem designed to support predictive automation and adaptive home management through integrated smart modules.
+
+### AquaTrace – AI-Driven Coastal Pollution Fingerprinting and Source Identification System
+
+[View Repository](https://github.com/Anush-eng/AquaTrace-AI-Driven-Coastal-Pollution-Fingerprinting-and-Source-Identification-System)
+
+An intelligent coastal water monitoring system focused on pollution fingerprinting, environmental data analysis and potential pollution source identification.
+
+### InciHeal – Autonomous AI-Based Incident Detection and Self-Healing System
+
+An intelligent system designed to monitor web applications, detect runtime failures, analyze potential root causes and execute predefined corrective actions.
+
+**Tech:** Python, FastAPI, React.js, LangChain.
+
+### AgriSure – AI-Driven Contract Farming System for Stable Market Access
+
+[View Repository](https://github.com/Anush-eng/AgriSure-AI-Driven-Contract-Farming)
+
+An AI-powered agricultural platform focused on crop price prediction and digital contract farming to support stable market access.
+
+**Tech:** Python, React.js, Node.js, MongoDB, Scikit-learn.
+
+### CareerVerse – Career Development and Internship Readiness Platform
+
+An Android-based career development platform designed to support personalized learning roadmaps and role-based access.
+
+**Tech:** Java, Android Studio, Gson, SharedPreferences.
 
 ---
 
@@ -76,34 +103,6 @@
 
 ---
 
-## Featured Projects
-
-### InciHeal
-
-Autonomous AI-Based Incident Detection and Self-Healing System for Web Applications.
-
-**Tech:** Python, FastAPI, React.js, LangChain.
-
-### AgriSure
-
-AI-powered Crop Price Prediction and Digital Contract Farming Platform.
-
-**Tech:** Python, React.js, Node.js, MongoDB, Scikit-learn.
-
-### UrbanMapper AI
-
-Satellite imagery intelligence with automated change detection and image segmentation.
-
-**Tech:** Python, U-Net, EuroSAT, Sentinel-2, QGIS.
-
-### CareerVerse
-
-Android-based Career Development and Internship Readiness Platform.
-
-**Tech:** Java, Android Studio, Gson, SharedPreferences.
-
----
-
 ## Experience & Leadership
 
 - **Internshala Student Partner (ISP)** – Student engagement and campus outreach.
@@ -145,7 +144,7 @@ Android-based Career Development and Internship Readiness Platform.
   <a href="https://www.linkedin.com/in/anushb12345/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/Anush-eng">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
